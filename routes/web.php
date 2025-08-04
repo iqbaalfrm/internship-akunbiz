@@ -19,3 +19,4 @@ Route::post('/incomes', [TransactionController::class, 'store'])->name('incomes.
 Route::get('/incomes/{id}/edit', [TransactionController::class, 'edit'])->name('incomes.edit');
 Route::put('/incomes/{id}', [TransactionController::class, 'update'])->name('incomes.update');
 Route::delete('/incomes/{id}', [TransactionController::class, 'destroy'])->name('incomes.destroy');
+
